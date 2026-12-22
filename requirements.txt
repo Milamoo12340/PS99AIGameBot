@@ -16,7 +16,7 @@ alembic==1.16.5
 altgraph
 anaconda-cli-base
 annotated-types
-anyio==4.10.0
+anyio==4.14.2
 parse_rest
 archspec 
 parse-it
