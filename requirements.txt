@@ -39,7 +39,7 @@ contourpy
 cryptography 
 cycler==0.12.1
 databricks-sdk==0.64.0
-datasets==4.0.0
+datasets==5.0.1
 dill
 distro 
 docker
