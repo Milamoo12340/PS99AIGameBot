@@ -305,7 +305,7 @@ waitress==3.0.2
 wcwidth==0.2.13
 webencodings
 Werkzeug
-wheel==0.45.1
+wheel==0.46.2
 win_inet_pton
 wrapt==1.17.3
 xgboost
